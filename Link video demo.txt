@@ -1,0 +1,2 @@
+Link video demo(tua nhanh x1.5): https://youtu.be/Bw8vl94rIzQ
+Tệp CSV được tự động tạo tại: C:\SCADA_Reports\Bao_Cao_Theo_Ca.csv
